@@ -4,15 +4,106 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
   <title>Amazon</title>
 </head>
 <body>
  <header>
-   <nav>
+   <nav id="primary">
+      <div id="logo">
+        <a href="index.html"><img src="files/amz_logo.png" alt="Amazon Logo"></a>
+      </div>
 
-   </nav>
+      <div id="delivery">
+        <i style="color: white; margin-right: 10px;" class="fa-lg fa-solid fa-location-dot"></i>
+        <span>
+        Deliver to <br>
+        India
+        </span>
+      </div>
+
+      <div id="search">
+        <select id="search_dropdown">
+          <option value="all">All</option>
+          <option value="electronics">Electronics</option>
+          <option vlaue="toys">Toys</option>
+          <option value="books">Books</option>
+        </select>    
+        <input type="text" id="search_type">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <div id="language"> 
+          <img src="files/usa_flag.png" alt="flag">
+          <select>
+            <option value="english">EN</option>
+            <option value="hindi">HI</option>
+            <option value="japanese">JP</option>
+          </select>
+      </div>
+
+      <div id="sign">
+          <span>
+            Hello, sign in<br>
+            <b>Accounts & Lists</b>
+          </span>
+      </div>
+
+      <div id="ret_ord">
+          <span>
+            Return &<br>
+            <b>Orders</b>
+          </span>
+      </div>
+
+      <div id="cart">
+        <i class="fa-2xl fa-solid fa-cart-shopping"></i>
+        <snpan>Cart</snpan>
+      </div>
+    </nav>
+    <nav id="secondary">
+      <div id="menu">
+          <i class="fa-solid fa-bars"></i>
+          <span>ALL</span>
+        </div>
+        <span>Amazon haul</span>
+        <span>
+          <select>
+            <option>Medical Care</option>
+            <option>etc</option>
+            <option>etc</option>
+            <option>etc</option>
+            <option>etc</option>
+            <option>etc</option>
+          </select>
+        </span>
+        <span>Luxury</span>
+        <span>Best Sellers</span>
+        <span>Amazon Basics</span>
+        <span>
+          <select>
+            <option>Groceries</option>
+            <option>etc</option>
+            <option>etc</option>
+            <option>etc</option>
+            <option>etc</option>
+            <option>etc</option>
+          </select>
+        </span>
+        <span>New Releases</span>
+        <span> Today's Deals</span>
+        <span>
+          <select>
+            <option>Prime</option>
+            <span>etc</span>
+            <span>etc</span>
+            <span>etc</span>
+            <span>etc</span>
+          </select>
+        </span>
+        <span>Reistery</span>
+    </nav>
  </header> 
 </body>
 </html>
