@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #121212; /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #232526, #121212);
+  background: linear-gradient(to right, #232526, #121212);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  color: #e0e0e0;
+}
+
+h1 {
+  font-weight: normal;
+  font-size: 2.5rem;
+  margin: 1.5rem 0;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.year-progress-container {
+  display: grid;
+  grid-template-columns: repeat(31, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+  gap: 4px; /* Increased gap */
+  width: 70%;
+  max-width: 600px;
+  margin-bottom: 1rem;
+}
+
+.day-box {
+  width: 100%;
+  padding-bottom: 100%; /* Creates a square aspect ratio */
+  border-radius: 1px;
+}
+
+.day-box.passed {
+  background-color: #333; /* Dark grey for passed days */
+  opacity: 0.7;
+}
+
+.day-box.remaining {
+  background-color: #ccc; /* Lighter grey for remaining days */
+  opacity: 0.4;
+}
+
+.stats-container {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat {
+  text-align: center;
+}
+
+.big-text {
+  font-weight: bold;
+  font-size: 3rem;
+  line-height: 1;
+  margin: 0;
+}
+
+/* Make "days left" more striking */
+.stat:last-child .big-text {
+    color: #FFD700; /* Gold color */
+    text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700;
+}
+
+
+.quote-container {
+  width: 70%;
+  max-width: 450px;
+  text-align: center;
+  padding: 0.8rem;
+  border-radius: 8px;
+  background-color: rgba(0,0,0,0.2);
+}
+
+#quote {
+  font-size: 1rem;
+  font-style: italic;
+  margin: 0;
+}
