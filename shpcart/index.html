@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>My SHOP</h1>
+      <div class="nav">
+        <ul id="nav-list">
+          <li><button id="shop">Shop</button></li>
+          <li><button id="cart">Cart</button></li>
+          <li>Payment</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div id="shop-items">
+        <div class="items" data-id='1' data-name="Beyblade" data-price="200">
+          <div id="item1-image" class="images"></div>
+          <div class="descrip">
+            <div class="name">Beyblade</div>
+            <div class="info">This is a beyblade</div>
+            <div class="purchase">
+              <span>Price: $200</span>
+              <button class="addCart">Cart</button>
+            </div>
+          </div>
+        </div> 
+        <div id="item2" class="items" data-id='2'>
+          <div id="item2-image" class="images"></div>
+          <div class="descrip">
+            <div class="name">Pokemon Cards</div>
+            <div class="info">These are pokemon cards</div>
+            <div class="purchase">
+              <span>Price: $500</span>
+              <button class="addCart">Cart</button>
+            </div>
+          </div>
+        </div> 
+        <div id="item3" class="items" data-id='3'>
+          <div id="item3-image" class="images"></div>
+          <div class="descrip">
+            <div class="name">Death Note</div>
+            <div class="info">This is the death note</div>
+            <div class="purchase">
+              <span>Price: $700</span>
+              <button class="addCart">Cart</button>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+      <div id="cart-items">
+        <div class="cart-item">Hello World!!</div>
+        <div class="price"></div>
+      </div>
+    </main>
+
+    <footer>
+      <h5>Contact</h5>
+      <span>123456789 |</span>
+      <span>contact@gmail.com |</span>
+      <span>Goa</span>
+    </footer>
+
+  </body>
+</html>
