@@ -56,7 +56,6 @@
   border-bottom-left-radius: 5px;
   border: none;
   padding: 0px;
-
 }
 
 #search_type{
@@ -108,7 +107,26 @@ nav#secondary{
   border : none;
 }
 
+#secondary span:hover {
+  border: 1px solid white;
+}
+
 #secondary option{
   font-size: 25px;
 } 
 
+footer #backtop{
+  height: 20px;
+  background-color: #37475A;
+  text-align: center;
+}
+
+footer #about {
+  background-color: #232F3E;
+} 
+
+footer #footerlinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
