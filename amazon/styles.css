@@ -1,5 +1,5 @@
 *{
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, sans-serif;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont;
     border: border-box;
     color: white;
 }
@@ -178,4 +178,48 @@ footer #services {
   font-size:10px;
   text-align: center;
   grid-column: 1/5;
+}
+
+#main_banner {
+  height: 600px;
+  width: 100%;
+  background-image: url("files/1banner.jpg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  z-index : -1;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  background-color: white;
+}
+
+.card bold, .card span {
+  color: black;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  padding: 10px;
+}
+
+.images img {
+  height: 130px;
+  width: 150px;
+  object-fit: cover;
 }
