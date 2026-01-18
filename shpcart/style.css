@@ -1,5 +1,5 @@
 * {
-  background-color: white;
+  background-color: beige;
   border: border-box;
   font-family: serif;
   margin: 10px;
@@ -19,14 +19,15 @@ h1 {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  background-color: red;
-  height: 60px;
+  background-color: peachpuff;
+  list-style-type: none;
+  height: 65px;
   margin: 5px;
   padding: 0;
 }
 
 #nav-list li{
-  background-color: red;
+  background-color: peachpuff;
 }
 
 #shop-items {
@@ -35,7 +36,7 @@ h1 {
   align-items: center;
 }
 
-#cart-items {
+#cart {
   display: none;
   flex-direction: column;
   align-items: center;
@@ -44,7 +45,7 @@ h1 {
 .items {
   display: flex;
   align-items: center;
-  background-color: blue;
+  background-color: peru;
 }
 
 .images {
@@ -60,6 +61,14 @@ h1 {
   align-items: center;
 }
 
+#cart-shop {
+  display: flex;
+}
+
+#cart-pay {
+  display:none;
+}
+
 #item1-image {
   height: 200px;
   width: 300px;
@@ -70,13 +79,68 @@ h1 {
 #item2-image {
   height: 200px;
   width: 300px;
-  background-image: url("images/beyblade.webp");
+  background-image: url("images/pokemon_cards.webp");
   background-size: cover;
 }
 
 #item3-image {
   height: 200px;
   width: 300px;
-  background-image: url("images/beyblade.webp");
+  background-image: url("images/death_note.webp");
   background-size: cover;
+}
+
+#payment {
+  display: none;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#grandTotal{
+  display: flex;
+  justify-content: center;
+}
+#payment form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+}
+
+#payment form * {
+  width: 60%;
+}
+
+#address {
+  margin: 40px 0;
+}
+
+#payment fieldset {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+#address input {
+  width : 80%;
+}
+
+.payDetails {
+  display: none;
+  flex-direction: column;
+}
+
+footer {
+  display: flex;
+  flex-direction:  column;
+  align-items: center;
+  background-color: peachpuff;
+}
+
+footer *{
+  color: black;
+  background-color: peachpuff;
 }

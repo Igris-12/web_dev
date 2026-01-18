@@ -13,16 +13,16 @@
       <h1>My SHOP</h1>
       <div class="nav">
         <ul id="nav-list">
-          <li><button id="shop">Shop</button></li>
-          <li><button id="cart">Cart</button></li>
-          <li>Payment</li>
+          <li><button id="toshop">Shop</button></li>
+          <li><button id="tocart">Cart</button></li>
+          <li><button id="topayment">Payment</button></li>
         </ul>
       </div>
     </header>
 
     <main>
       <div id="shop-items">
-        <div class="items" data-id='1' data-name="Beyblade" data-price="200">
+        <div class="items" data-id='item1' data-name="beyblade" data-price="200">
           <div id="item1-image" class="images"></div>
           <div class="descrip">
             <div class="name">Beyblade</div>
@@ -33,7 +33,7 @@
             </div>
           </div>
         </div> 
-        <div id="item2" class="items" data-id='2'>
+        <div class="items" data-id='item2' data-name="pokemonCards" data-price="500">
           <div id="item2-image" class="images"></div>
           <div class="descrip">
             <div class="name">Pokemon Cards</div>
@@ -44,7 +44,7 @@
             </div>
           </div>
         </div> 
-        <div id="item3" class="items" data-id='3'>
+        <div class="items" data-id='item3' data-name="deathNote" data-price="700">
           <div id="item3-image" class="images"></div>
           <div class="descrip">
             <div class="name">Death Note</div>
@@ -57,17 +57,68 @@
         </div> 
       </div>
 
-      <div id="cart-items">
-        <div class="cart-item">Hello World!!</div>
-        <div class="price"></div>
+      <div id='cart'>
+        <div id="cart-items"></div>
+        <div id="price-section">
+          <bold> Grand Total: Rs.</bold>
+          <div id='cart-price'>0</div>
+          <button id='cart-pay'>Place Order</button>
+          <button id='cart-shop'>Shop Items</button>
+        </div>
+      </div>
+
+      <div id='payment'>
+        <h3>Payment</h3>
+        <div id='grandTotal'>
+          <bold>Grand Total: $</bold>
+          <div id='payment-price'>0</div>
+        </div>
+        <form>
+        <div id='address'>
+            <span>Address: </span>
+            <input type='text'>
+          </div>
+        <fieldset>
+          <legend>Payment Method</legend>
+          <label>        
+            <input name='payMethod' type='radio' value='cash'>Cash
+          </label>
+          <label>
+            <input name='payMethod' type='radio' value='upi'>UPI
+          </label>
+          <label>
+            <input name='payMethod' type='radio' value='card'>Card
+          </label>
+        </fieldset>
+        <div class='payDetails' id='cash'>
+          <span>To Be Paid on Delivery</span>
+          </div>
+        <div class='payDetails' id='upi'>
+            <span>UPI id:</span>
+            <input type='text'>
+            <span>Phone number: </span>
+            <input type='number'>
+          </div>
+        <div class='payDetails' id='card'>
+            <span>Card Number: </span>
+            <input type='text'>
+            <span>Exp Date: </span>
+            <input type='date'>
+            <span>CVV:</span>
+            <input type='number'>
+          </div>
+          <button type='submit' id='Order'>Place Order</button>
+        </form>
       </div>
     </main>
 
     <footer>
       <h5>Contact</h5>
-      <span>123456789 |</span>
-      <span>contact@gmail.com |</span>
-      <span>Goa</span>
+      <div>
+        <span>123456789 |</span>
+        <span>contact@gmail.com |</span>
+        <span>Goa</span>
+      </div>
     </footer>
 
   </body>
