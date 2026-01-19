@@ -1,5 +1,58 @@
 //@ts-check
 document.addEventListener('DOMContentLoaded', () => {
+  // All the Product details in JS
+  const products = [
+    {
+      id: 'item1',
+      name: 'Beyblade',
+      price: 200,
+      image: 'images/beyblade.webp',
+      description: 'This is a beyblade'
+    },
+    {
+      id: 'item2',
+      name: 'Pokemon Cards',
+      price: 500,
+      image: 'images/pokemon_cards.webp',
+      description: 'These are pokemon cards'
+    },
+    {
+      id: 'item3',
+      name: 'Death Note',
+      price: 700,
+      image: 'images/death_note.webp',
+      description: 'This is the death note'
+    }
+  ];
+
+  // Rendering function the products from JS array
+  function renderShopItems() {
+    const shopContainer = document.getElementById('shop-items');
+    let allItemsHTML = ''; 
+
+    products.forEach(product => {
+      const itemHTML = `
+        <div class="items" data-id='${product.id}' data-name="${product.name}" data-price="${product.price}">
+          <div id="${product.id}-image" class="images" style="background-image: url('${product.image}');"></div>
+          <div class="descrip">
+            <div class="name">${product.name}</div>
+            <div class="info">${product.description}</div>
+            <div class="purchase">
+              <span>Price: $${product.price}</span>
+              <button class="addCart">Cart</button>
+            </div>
+          </div>
+        </div>
+      `;
+      allItemsHTML += itemHTML;
+    });
+
+    shopContainer.innerHTML = allItemsHTML;
+  }
+
+  //Rendering the Shop page
+  renderShopItems();
+
   let shopPg = document.getElementById('shop-items');
   let cartPg = document.getElementById('cart');
   let payPg = document.getElementById('payment');
@@ -36,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       sum += price * noItems;
     });
-    
+
     return sum;
   }
 
@@ -119,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let itemToRemove = event.target.closest('.items');
       let count = itemToRemove.querySelector('.counter');
       if(itemToRemove.dataset.count == 1){
-      itemToRemove.remove();
+        itemToRemove.remove();
       }
       else{
         itemToRemove.dataset.count--;
@@ -143,7 +196,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Payment JS
-  
+
   let payOptions = document.querySelectorAll('input[name="payMethod"]');
   let payDetails = document.getElementsByClassName('payDetails');
 
@@ -151,13 +204,13 @@ document.addEventListener('DOMContentLoaded', () => {
     option.addEventListener('change', event => {
       Array.from(payDetails).forEach(detail => {
         detail.style.display = 'none';
-        });
+      });
       let detailToShow = document.getElementById(event.target.value);
       if(detailToShow){
         detailToShow.style.display= 'flex';
       }
-      });   
-    });
+    });   
+  });
 
   let Order = document.getElementById('Order');
   Order?.addEventListener('click', event => {
